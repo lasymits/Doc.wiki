@@ -1,8 +1,0 @@
-■ログ置き場
-
-新再生回数ログ：PlayBackLog
-人物カウントログ：PeopleCountLog
-顔認識ログ：FaceRecognitionLog
-結合版顔認識ログ：ConnectedContentFaceLog
-整形版人物カウントログ：OrganizedCountLog
-タッチ操作ログ：TouchLog
